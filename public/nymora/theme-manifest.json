@@ -1,0 +1,118 @@
+{
+  "brand": "NYMORA",
+  "footer": "RHLIVERSE",
+  "themes": [
+    {
+      "id": "cyberpunk",
+      "label": "Cyberpunk",
+      "accent": "#76D7FF",
+      "secondary": "#5E5CE6",
+      "asset": "nymora/themes/cyberpunk.svg"
+    },
+    {
+      "id": "mythic",
+      "label": "Mythic",
+      "accent": "#E9B975",
+      "secondary": "#A56BDE",
+      "asset": "nymora/themes/mythic.svg"
+    },
+    {
+      "id": "cosmic",
+      "label": "Cosmic",
+      "accent": "#C6B4FF",
+      "secondary": "#6562F5",
+      "asset": "nymora/themes/cosmic.svg"
+    },
+    {
+      "id": "nature",
+      "label": "Nature",
+      "accent": "#A3FBE0",
+      "secondary": "#268B75",
+      "asset": "nymora/themes/nature.svg"
+    },
+    {
+      "id": "vintage",
+      "label": "Vintage",
+      "accent": "#F1CD9B",
+      "secondary": "#B56562",
+      "asset": "nymora/themes/vintage.svg"
+    },
+    {
+      "id": "gamer",
+      "label": "Gamer",
+      "accent": "#C8FA74",
+      "secondary": "#538E7C",
+      "asset": "nymora/themes/gamer.svg"
+    },
+    {
+      "id": "aesthetic",
+      "label": "Aesthetic",
+      "accent": "#F1BEEA",
+      "secondary": "#9B76D6",
+      "asset": "nymora/themes/aesthetic.svg"
+    },
+    {
+      "id": "minimal",
+      "label": "Minimal",
+      "accent": "#F4F0FF",
+      "secondary": "#777991",
+      "asset": "nymora/themes/minimal.svg"
+    },
+    {
+      "id": "ethereal",
+      "label": "Ethereal",
+      "accent": "#D8CCFF",
+      "secondary": "#A3CFFF",
+      "asset": "nymora/themes/ethereal.svg"
+    },
+    {
+      "id": "noir",
+      "label": "Noir",
+      "accent": "#A8B9D9",
+      "secondary": "#514E76",
+      "asset": "nymora/themes/noir.svg"
+    },
+    {
+      "id": "royal",
+      "label": "Royal",
+      "accent": "#F6D69B",
+      "secondary": "#A77CFF",
+      "asset": "nymora/themes/royal.svg"
+    },
+    {
+      "id": "fantasy",
+      "label": "Fantasy",
+      "accent": "#D4B7FF",
+      "secondary": "#FF9CCB",
+      "asset": "nymora/themes/fantasy.svg"
+    },
+    {
+      "id": "futuristic",
+      "label": "Futuristic",
+      "accent": "#9DF6FF",
+      "secondary": "#428AF1",
+      "asset": "nymora/themes/futuristic.svg"
+    },
+    {
+      "id": "cozy",
+      "label": "Cozy",
+      "accent": "#FFD0B1",
+      "secondary": "#CF7D90",
+      "asset": "nymora/themes/cozy.svg"
+    },
+    {
+      "id": "oceanic",
+      "label": "Oceanic",
+      "accent": "#86E9F3",
+      "secondary": "#416BCA",
+      "asset": "nymora/themes/oceanic.svg"
+    },
+    {
+      "id": "abstract",
+      "label": "Abstract",
+      "accent": "#F4B8FF",
+      "secondary": "#76E5D4",
+      "asset": "nymora/themes/abstract.svg"
+    }
+  ]
+}
